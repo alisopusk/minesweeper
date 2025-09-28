@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/flag.png</file>
+        <file>resources/face.png</file>      
+        <file>resources/winking.png</file>  
+        <file>resources/mine.png</file>
+        <file>resources/cross.png</file> 
+        <file>resources/dead.png</file>    
+        <file>resources/surprised.png</file>  
+        <file>resources/cool.png</file>
+    </qresource>
+</RCC>
